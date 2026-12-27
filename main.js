@@ -1,0 +1,1 @@
+"use strict"; console.info("OMIYA WORKS development preview 0.1");
